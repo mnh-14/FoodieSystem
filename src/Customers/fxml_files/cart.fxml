@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="450.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Customers.controllers.CartController">
+   <children>
+      <Button fx:id="closeButton" layoutX="395.0" layoutY="14.0" mnemonicParsing="false" onAction="#closeCart" text="Close" />
+      <Button layoutX="353.0" layoutY="361.0" mnemonicParsing="false" onAction="#placeOrder" prefHeight="25.0" prefWidth="85.0" text="Place Order" />
+      <Button layoutX="260.0" layoutY="361.0" mnemonicParsing="false" onAction="#clearCart" prefHeight="25.0" prefWidth="85.0" text="Clear All" />
+      <Label alignment="CENTER" layoutX="141.0" layoutY="6.0" prefHeight="37.0" prefWidth="138.0" text="Cart">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TableView fx:id="cartTableView" layoutX="5.0" layoutY="55.0" prefHeight="291.0" prefWidth="440.0">
+         <columns>
+            <TableColumn fx:id="foodNameCollumn" editable="false" prefWidth="230.0" text="Name" />
+            <TableColumn fx:id="foodPriceCollumn" editable="false" prefWidth="109.0" resizable="false" text="Price" />
+            <TableColumn fx:id="removeButtonCollumn" editable="false" prefWidth="98.0" resizable="false" text="Remove" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>

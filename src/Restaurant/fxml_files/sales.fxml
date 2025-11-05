@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="542.0" prefWidth="548.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Restaurant.controllers.SalesSceneController">
+   <children>
+      <Button fx:id="backButton" layoutX="437.0" layoutY="496.0" mnemonicParsing="false" onAction="#backButtonAction" prefHeight="32.0" prefWidth="97.0" text="Back" />
+      <TableView fx:id="dataTable" layoutX="5.0" layoutY="103.0" prefHeight="350.0" prefWidth="538.0">
+        <columns>
+          <TableColumn fx:id="foodName" prefWidth="338.0" text="Food Name" />
+          <TableColumn fx:id="foodPrice" prefWidth="77.0" text="Price" />
+            <TableColumn fx:id="numberSold" prefWidth="122.0" text="Quantity" />
+        </columns>
+      </TableView>
+      <Label alignment="CENTER" layoutX="52.0" layoutY="14.0" prefHeight="38.0" prefWidth="419.0" text="Your Sales Information">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Button fx:id="moreInfo" layoutX="437.0" layoutY="453.0" mnemonicParsing="false" onAction="#showSelectedInfo" prefHeight="32.0" prefWidth="84.0" text="Show More" />
+   </children>
+</AnchorPane>

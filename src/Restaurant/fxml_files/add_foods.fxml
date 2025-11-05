@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="542.0" prefWidth="548.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Restaurant.controllers.AddFoodController">
+   <children>
+      <Label alignment="CENTER" layoutX="155.0" layoutY="14.0" prefHeight="42.0" prefWidth="239.0" text="Add Food">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="20.0" layoutY="113.0" prefHeight="35.0" prefWidth="109.0" text="Food Name" />
+      <TextField fx:id="foodName" layoutX="129.0" layoutY="113.0" prefHeight="35.0" prefWidth="388.0" promptText="eg. Fried Rice" />
+      <Label alignment="CENTER" layoutX="20.0" layoutY="165.0" prefHeight="35.0" prefWidth="109.0" text="Food Catagory" />
+      <TextField fx:id="foodCatagory" layoutX="129.0" layoutY="165.0" prefHeight="35.0" prefWidth="388.0" promptText="eg. Rice" />
+      <Label alignment="CENTER" layoutX="20.0" layoutY="221.0" prefHeight="35.0" prefWidth="109.0" text="Food Price" />
+      <TextField fx:id="foodPrice" layoutX="129.0" layoutY="221.0" prefHeight="35.0" prefWidth="388.0" promptText="eg 3.99" />
+      <Button fx:id="addButton" layoutX="129.0" layoutY="319.0" mnemonicParsing="false" onAction="#addFoodToMenu" prefHeight="42.0" prefWidth="128.0" text="Add" />
+      <Button fx:id="clearButton" layoutX="304.0" layoutY="319.0" mnemonicParsing="false" onAction="#clearTextFields" prefHeight="42.0" prefWidth="128.0" text="Clear" />
+      <Button layoutX="417.0" layoutY="489.0" mnemonicParsing="false" onAction="#backButtonAction" prefHeight="25.0" prefWidth="109.0" text="Back" />
+   </children>
+</AnchorPane>

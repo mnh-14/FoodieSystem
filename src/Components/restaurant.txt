@@ -1,0 +1,5 @@
+2,IHOP,4.3,$$,77494,Breakfast and Brunch,Family Meals,Burgers,12345
+4,McDonalds,4.7,$,98346,Burgers,Fast Food,,12345
+5,Sultan's Rannaghor,12.5,$$,12134,Biriani,Rice,Beverage,12345
+3,Starbucks,4.9,$,99218,Coffee and Tea,Breakfast and Brunch,Bakery,12345
+1,KFC,4.3,$$$,98531,Chicken,Fast Food,Family Meals,12345
