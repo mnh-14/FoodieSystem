@@ -13,7 +13,7 @@ runapp.bat
 
 ## Detailed Info
 ### Architecture
-The backend server using made using multithreading and socket programming. The frontend is made from JavaFX, a java GUI toolkit. As for the database, it was maintained as 2 text file, no robust database system was used.
+The backend server made using multithreading and socket programming. The frontend is made from JavaFX, a java GUI toolkit. As for the database, it was maintained as 2 text file, no robust database system was used.
 
 ### What it does
 One can login as a customer, search through the search bar for food, order them in different quantities. 
